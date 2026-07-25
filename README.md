@@ -178,9 +178,9 @@ The cache directory must be private and owned by the user running the greeter. T
 
 The original project remains available from Arch Linux's official repositories as `greetd-tuigreet`. Tuigreety is published to the AUR in three variants:
 
-- `greetd-tuigreety` builds the latest tagged release locally.
-- `greetd-tuigreety-bin` installs the prebuilt release binary.
-- `greetd-tuigreety-git` builds the latest `master` revision.
+- `greetd-tuigreety` builds the latest tagged release locally. [![AUR Version](https://img.shields.io/aur/version/greetd-tuigreety)](https://aur.archlinux.org/packages/greetd-tuigreety)
+- `greetd-tuigreety-bin` installs the prebuilt release binary. [![AUR Version](https://img.shields.io/aur/version/greetd-tuigreety-bin)](https://aur.archlinux.org/packages/greetd-tuigreety-bin)
+- `greetd-tuigreety-git` builds the latest `master` revision. [![AUR Version](https://img.shields.io/aur/version/greetd-tuigreety-git)](https://aur.archlinux.org/packages/greetd-tuigreety-git)
 
 All three install `/usr/bin/tuigreet` and `/etc/tuigreet/config.toml`, provide `greetd-greeter`, and conflict with `greetd-tuigreet` and each other. Package upgrades preserve administrator changes to the configuration file.
 
@@ -341,9 +341,9 @@ Use `tuigreet --mock` to inspect themes and layout changes without a running gre
 
 Optionally, a user can be selected from a menu instead of typing out their name, with the `--user-menu` option, this will present all users returned by NSS at the time `tuigreet` was run, with a UID within the acceptable range. The values for the minimum and maximum UIDs are selected as follows, for each value:
 
- * A user-provided value, through `--user-menu-min-uid` or `--user-menu-max-uid`;
- * **Or**, the available values for `UID_MIN` or `UID_MAX` from `/etc/login.defs`;
- * **Or**, hardcoded `1000` for minimum UID and `60000` for maximum UID.
+- A user-provided value, through `--user-menu-min-uid` or `--user-menu-max-uid`;
+- **Or**, the available values for `UID_MIN` or `UID_MAX` from `/etc/login.defs`;
+- **Or**, hardcoded `1000` for minimum UID and `60000` for maximum UID.
 
 `--user-autocomplete` uses the same filtered user set without displaying a list. On an empty field, Tab completes only when exactly one eligible user exists. After at least one character is entered, Tab completes a unique match or expands a shared prefix; if the prefix is already a complete username, Tab submits it as before. User discovery is disabled by default so administrators who treat local usernames as sensitive do not expose them accidentally.
 
